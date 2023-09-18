@@ -1,7 +1,6 @@
 Welcome to the Choreward Wiki!
 
-## Project Overview (TODO)
-This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
+## Project Overview
 
 In order to maintain a household, there are lots of tasks that need to get done throughout the day. However, often times, these tasks get neglected. Sometimes, people get distracted and turn their attention to something else. Other times, people intentionally put off their duties, as they can often be a pain to do. And keeping track of everything that needs to get done can be messy. Choreward sets to solve these problems by giving people an incentive to do their chores. Choreward is a website where people can create a set of chores for a household. A household owner creates and manages a household, where they can add and remove users, create chores/tasks for those users, and create incentives for users. There are two types of chores. The first are list chores, which are simple tasks kept on a TODO list. The second type are object chores. These chores are tied to household objects (i.e. dishwasher, garbage bin, etc.) that can have various states (i.e. a garbage bin can be filling up, full, or needing a bag). For example, if a garbage bin is full, then the chore of “take out the trash” is automatically created. This keeps all trash bin-related chores connected in the same location, instead of needing several independent list chores to accomplish the same effect. Every time a user completes a chore, they are awarded points. Users can redeem these points for things like profile decoration and household owner-created incentives.
 
