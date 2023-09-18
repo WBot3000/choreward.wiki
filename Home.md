@@ -10,11 +10,11 @@ To successfully implement this project, there are several features that need to 
 - Project Lead:
 - Project Manager:
 - Development Lead:
-- Architect:
+- Architect:(apply for Rongda Kang)
 - Developers:
 - DevOps lead:
 - Test Lead:
-- UX Designer:
+- UX Designer: Rongda Kang
 - Risk Management:
 - Requirements Engineer:
 
