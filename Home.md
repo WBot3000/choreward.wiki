@@ -36,7 +36,10 @@ As Agile is being used, we will be able to go back and forth between different d
 * Week 4-5: Planning Design
 * Week 6-10: Implementation
 * Week 11-13: Validation and Verification
-
+## Project Management:
+We use Jira to Manage our Project, Our Project Site is at [https://choreward.atlassian.net/ ]
+Moreover, we use discord as our daily communication channel
+For the Production dev environment we use AWS.
 ## Risks
 * The team has more experience with front-end development than with back-end development. Because of this, development on the back-end will be monitored more closely. Team members will dedicate a small portion of their working time to studying back-end technology.
 * The team might end up porting the site to React Native if there is enough time. We will compare our current progress to the timeline, and if we are ahead at least two weeks, we will attempt the porting process, keeping a separate branch for the web app just in case the porting doesn't work out.
