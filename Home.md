@@ -6,44 +6,44 @@ In order to maintain a household, there are lots of tasks that need to get done 
 
 To successfully implement this project, there are several features that need to be dealt with. For starters, users need to be able to create groups (called households), which are used to group all the chores needed for a certain location together. They also need to be able to create chores (both the list chores and the object chores described above) that users can accomplish. After, the household owner needs to be able to invite other users to these groups. Finally, points must be awarded to users who do these chores, and these points must be redeemable for in-site items and out-of-site rewards (determined by the household owner). If these features are implemented, then the project will be considered a success. If we have extra time, then the ability to host competitions where people can compete to see who can do the most chores within a set time period might also be added.
 
-## Roles (TODO)
+## Roles
 - Project Lead: Walker Bove
 - Project Manager: Richard Kempinski
-- Development Lead:
-- Architect:(apply for Rongda Kang)
-- Developers:
-- DevOps lead:
-- Test Lead:
-- UX Designer: Rongda Kang
-- Risk Management:
-- Requirements Engineer:
+- Architect: Rongda Kang
+- Frontend Developers: Rongda Kang
+- Full-Stack Developers: Hantao Guo, Ruchita Paithankar
+- AWS Manager: Rongda Kang
+- DevOps lead: Ruchita Paithankar
+- Test Lead: Hantao Guo
+- UX Designer: Rongda Kang, Ruchita Paithankar
 
-## Communications Plan (TODO)
+## Communications Plan
 
-### Working team meetings (TODO)
-These meetings form the core of the team’s collaboration and can be used for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.  Except for the weekly status meetings, these are done without the manager’s (the instructor) involvement.   Often it can be done by the team during the time of the scheduled class while other teams are having status meetings, but this may not be convenient if the team is a hybrid mix where some members are on campus while others are remote.   
-
-Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed.   State here what has been agreed upon for the working team meetings.
+### Working team meetings
+Working meetings (for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.) will be on Saturdays from 3:00 PM to 4:00 PM
 
 ### Issues meetings
 If a team member has a problem with the project at any moment (either they are confused about what they should be doing, or they need help doing it), they can email the project lead (Walker Bove) for any advice, which he will respond to within 24-48 hours. If a team member has a problem with the group, they can contact the project manager (Richard Kempinski).
 
-### Status meetings (TODO)
-Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
+### Status meetings
+Status meetings (for discussing progress with the Project Manager) will take place within the time period of Wednesdays from 6:30 PM to 9:00 PM.
 
-## Timeline and Milestones (TODO)
-
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
-
+## Timeline and Milestones
+Current timeline. Subject to change.
+As Agile is being used, we will be able to go back and forth between different development steps to accommodate project changes. However, the main focus of the weeks are listed below.
 * Week 1: Gathering Requirements and Creating User Stories
 * Week 2-3: Planning Architecture
 * Week 4-5: Planning Design
 * Week 6-10: Implementation
 * Week 11-13: Validation and Verification
 
-## Risks (TODO)
-Describe any risks that you see for this project, and how they will be track and monitored.
+## Risks
 * The team has more experience with front-end development than with back-end development. Because of this, development on the back-end will be monitored more closely. Team members will dedicate a small portion of their working time to studying back-end technology.
+* The team might end up porting the site to React Native if there is enough time. We will compare our current progress to the timeline, and if we are ahead at least two weeks, we will attempt the porting process, keeping a separate branch for the web app just in case the porting doesn't work out.
+* The web app will need to store user data, some of which can be personal. Database functions should be contained in their own file, and each one should involve security measures when writing/retrieving data.
+* The web app will also need to store data of children under 13 years of age, so the application must abide by COPPA (https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312). The team will write up ample Terms and Conditions and a privacy policy, on top of performing data securing methods relevant to the previous bullet point every time they write a new database function.
 
-## Assumptions (TODO)
-State any assumptions you have about this project.
+## Assumptions
+* Target users have a device that can access the internet.
+* Every person within the household has their own device.
+* All members of the household are allowed to make an account.
