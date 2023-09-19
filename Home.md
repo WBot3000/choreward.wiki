@@ -25,10 +25,8 @@ These meetings form the core of the team’s collaboration and can be used for b
 
 Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed.   State here what has been agreed upon for the working team meetings.
 
-### Issues meetings (TODO)
-If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
-
-If a team member has a problem with the project, they can email the project lead (Walker Bove) for any advice, which he will respond to within 24-48 hours. If a team member has a problem with the group, they can contact the project manager (Richard Kempinski).
+### Issues meetings
+If a team member has a problem with the project at any moment (either they are confused about what they should be doing, or they need help doing it), they can email the project lead (Walker Bove) for any advice, which he will respond to within 24-48 hours. If a team member has a problem with the group, they can contact the project manager (Richard Kempinski).
 
 ### Status meetings (TODO)
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
