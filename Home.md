@@ -7,8 +7,8 @@ In order to maintain a household, there are lots of tasks that need to get done 
 To successfully implement this project, there are several features that need to be dealt with. For starters, users need to be able to create groups (called households), which are used to group all the chores needed for a certain location together. They also need to be able to create chores (both the list chores and the object chores described above) that users can accomplish. After, the household owner needs to be able to invite other users to these groups. Finally, points must be awarded to users who do these chores, and these points must be redeemable for in-site items and out-of-site rewards (determined by the household owner). If these features are implemented, then the project will be considered a success. If we have extra time, then the ability to host competitions where people can compete to see who can do the most chores within a set time period might also be added.
 
 ## Roles (TODO)
-- Project Lead:
-- Project Manager:
+- Project Lead: Walker Bove
+- Project Manager: Richard Kempinski
 - Development Lead:
 - Architect:(apply for Rongda Kang)
 - Developers:
@@ -28,6 +28,8 @@ Whether you have your working meetings during class time or not, each team shoul
 ### Issues meetings (TODO)
 If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
 
+If a team member has a problem with the project, they can email the project lead (Walker Bove) for any advice, which he will respond to within 24-48 hours. If a team member has a problem with the group, they can contact the project manager (Richard Kempinski).
+
 ### Status meetings (TODO)
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
 
@@ -35,8 +37,15 @@ Status meetings are meetings where the project manager and/or project leader rep
 
 Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
 
+* Week 1: Gathering Requirements and Creating User Stories
+* Week 2-3: Planning Architecture
+* Week 4-5: Planning Design
+* Week 6-10: Implementation
+* Week 11-13: Validation and Verification
+
 ## Risks (TODO)
 Describe any risks that you see for this project, and how they will be track and monitored.
+* The team has more experience with front-end development than with back-end development. Because of this, development on the back-end will be monitored more closely. Team members will dedicate a small portion of their working time to studying back-end technology.
 
 ## Assumptions (TODO)
 State any assumptions you have about this project.
