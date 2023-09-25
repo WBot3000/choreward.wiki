@@ -32,10 +32,10 @@ are the backbone of the infrastructure, providing a variety of solutions for hos
 (TODO)
 
 ## Non-functional Requirements
-**Availability:** The application contains a real-time component in the form of weekly tasks and family competitions, so the ability to access the site within a certain time period is a must. In order to achieve this, we'll...
-**Usability:** The application will be used by younger children, so ease of use is a must. Every time a person creates a new UI component is created, another member of the team will review it to determine how intuitive it is.
-**Performance:** The real-time components of this application and its use by children (who can often be impatient) mentioned above both contribute to the need for high performance. The team will aim for latency of at most 1-2 seconds for all of the application's features, continually testing this as more functionality is developed.
-**Security:** The application will contain personal account and family data (usernames and password, family names, videos). Since creating security solutions can be very challenging, we will use the built-in security protections of AWS services, as well as only collecting what is necessary for the app to function.
+- **Availability:** The application contains a real-time component in the form of weekly tasks and family competitions, so the ability to access the site within a certain time period is a must. In order to achieve this, every time the data is changed, it will be re-fetched, so the user is always working with the latest available data.
+- **Usability:** The application will be used by younger children, so ease of use is a must. Every time a person creates a new UI component is created, another member of the team will review it to determine how intuitive it is.
+- **Performance:** The real-time components of this application and its use by children (who can often be impatient) mentioned above both contribute to the need for high performance. The team will aim for latency of at most 1-2 seconds for all of the application's features, continually testing this as more functionality is developed.
+- **Security:** The application will contain personal account and family data (usernames and password, family names, videos). Since creating security solutions can be very challenging, we will use the built-in security protections of AWS services, as well as only collecting what is necessary for the app to function.
 
 ## Assumptions
 - User has access to the internet
