@@ -21,7 +21,7 @@ AWS Amplify
 
 ### Infrastructure
 **AWS Services**
-are the backbone of the infrastructure, providing a variety of solutions for hosting, computing, storage, and more. Here’s how AWS Services are configured in Choreward:
+are the backbone of the infrastructure, providing a variety of solutions for hosting, computing, storage, and more. 
 
 ## Solution Design
 
