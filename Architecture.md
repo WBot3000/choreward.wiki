@@ -1,5 +1,9 @@
 ## Overview
-The application will consist of a user-friendly client that is easy to navigate and fun to interact with. It will be hosted on AWS servers, and use AWS services for all of its features. It will use a comprehensive non-relational database that supports a variety of data types (e.g. text, images, and videos).
+Choreward is an interactive family-oriented application designed to manage to-do lists and host family contests with video submissions. The application will consist of a user-friendly client that is easy to navigate and fun to interact with. It will be hosted on AWS servers, and use AWS services for all of its features. It will use a comprehensive non-relational database that supports a variety of data types (e.g. text, images, and videos).
+
+- **Type of Application:** Web and Mobile Application
+- **Hosting:** AWS Cloud-based hosting platform
+- **Types of Users:** Admin, Parents, Children, Roommates
 
 ## Technology Stack
 
@@ -12,13 +16,16 @@ AWS Amplify
 - Dynamo DB
 - S3
 - Appsync
+- Cloud Watch (For Monitoring Development and Testing)
+- I AM (For Privileged access)
 
 ### Infrastructure
-AWS Services
+**AWS Services**
+are the backbone of the infrastructure, providing a variety of solutions for hosting, computing, storage, and more. Here’s how AWS Services are configured in Choreward:
 
 ## Solution Design
 
-### High Level Context View
+### High-Level Context View
 (TODO)
 
 ### Container View
@@ -35,3 +42,6 @@ AWS Services
 - User has basic operating knowledge of how to operate web applications
 - Application frontend design should be mobile-friendly
 - If application crashes, data will be backed up
+
+## Presentation Resources
+The PPT Slides could be find here (https://docs.google.com/presentation/d/1N5axtHyf5kp1UWwgLGyzdPX78JBpNUwJQKqXr-HF0R0/edit?usp=sharing)
