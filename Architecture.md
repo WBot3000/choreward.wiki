@@ -1,16 +1,22 @@
 ## Overview
-(TODO)
+The application will consist of a user-friendly client that is easy to navigate and fun to interact with. It will be hosted on AWS servers, and use AWS services for all of its features. It will use a comprehensive non-relational database that supports a variety of data types (e.g. text, images, and videos).
 
 ## Technology Stack
 
 ### Languages
-(TODO)
+JavaScript
+- React.js
+GraphQL
 
 ### Tools
-(TODO)
+AWS Amplify
+- Amazon Cognito
+- Dynamo DB
+- S3
+- Appsync
 
 ### Infrastructure
-(TODO)
+AWS Services
 
 ## Solution Design
 
@@ -22,6 +28,10 @@
 
 ## Non-functional Requirements
 (TODO)
+Availability: The application contains a real-time component in the form of weekly tasks and family competitions, so the ability to access the site within a certain time period is a must. In order to achieve this, we'll...
+Usability: The application will be used by younger children, so ease of use is a must. Every time a person creates a new UI component is created, another member of the team will review it to determine how intuitive it is.
+Performance: The real-time components of this application and its use by children (who can often be impatient) mentioned above both contribute to the need for high performance. The team will aim for latency of at most 1-2 seconds for all of the application's features, continually testing this as more functionality is developed.
+Security: The application will contain personal account and family data (usernames and password, family names, videos). Since creating security solutions can be very challenging, we will use the built-in security protections of AWS services, as well as only collecting what is necessary for the app to function.
 
 ## Assumptions
 (TODO)
