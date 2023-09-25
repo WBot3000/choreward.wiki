@@ -4,8 +4,7 @@ The application will consist of a user-friendly client that is easy to navigate 
 ## Technology Stack
 
 ### Languages
-JavaScript (React.js)
-GraphQL
+JavaScript (React.js), GraphQL
 
 ### Tools
 AWS Amplify
