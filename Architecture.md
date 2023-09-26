@@ -30,7 +30,7 @@ are the backbone of the infrastructure, providing a variety of solutions for hos
 
 
 ### Container View
-(TODO)
+![Choreward Container View](https://github.com/WBot3000/choreward/blob/main/img/containerView.png)
 
 ## Non-functional Requirements
 - **Availability:** The application contains a real-time component in the form of weekly tasks and family competitions, so the ability to access the site within a certain time period is a must. In order to achieve this, every time the data is changed, it will be re-fetched, so the user is always working with the latest available data.
