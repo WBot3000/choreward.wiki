@@ -26,7 +26,8 @@ are the backbone of the infrastructure, providing a variety of solutions for hos
 ## Solution Design
 
 ### High-Level Context View
-(TODO)
+![Choreward Context View](https://github.com/WBot3000/choreward/assets/54967388/7b76e39a-8c90-4da6-b8f5-c117ba2713a3)
+
 
 ### Container View
 (TODO)
