@@ -27,3 +27,14 @@ My Families Page (Basic User)
 My Families (Family Head)  
 ![image](https://github.com/WBot3000/choreward/assets/54967388/d7488b83-ed81-4845-8e26-34cba4a24842)
 
+Manage Family Modal  
+![image](https://github.com/WBot3000/choreward/assets/54967388/26d27b52-51f6-441b-b21c-36a2627f18d8)
+
+Family Upload Browser Modal  
+![image](https://github.com/WBot3000/choreward/assets/54967388/9278e119-437e-4c5c-8cc5-e38603b24516)
+
+Family Upload Image/Video Viewer Modal  
+![image](https://github.com/WBot3000/choreward/assets/54967388/b225d598-4c45-4a84-847d-2e4cad66a40c)
+
+User Options Modal  
+![image](https://github.com/WBot3000/choreward/assets/54967388/a636006d-1ba6-4b19-ac9a-113b16c44634)
