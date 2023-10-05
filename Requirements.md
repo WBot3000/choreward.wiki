@@ -10,3 +10,20 @@ As Choreward functions as both a competitive game and a social media app, featur
 - The system will turn likes earned into points for the user who posted it at a set conversion rate
 - The creators of family groups should be able to create custom rewards for other members of the family to exchange for points
 - The creators of family groups should be able to challenge other families in 1 on 1 chore competitions, where members of both families post as many videos of them doing chores as they can, with the winner being determined by whichever family's videos get the most likes.
+
+## Mockups
+Weekly Tasks Page  
+![image](https://github.com/WBot3000/choreward/assets/54967388/08b0baae-f43d-4d65-bb06-232ad95f9ea6)
+
+Family Fights Page (My Fights)  
+![image](https://github.com/WBot3000/choreward/assets/54967388/2cb5c55a-959f-46c2-a0f7-9f987565dca2)
+
+Family Fights Page (Other Fights)  
+![image](https://github.com/WBot3000/choreward/assets/54967388/c8ba44a7-c7f2-443e-abab-08ce3e525378)
+
+My Families Page (Basic User)  
+![image](https://github.com/WBot3000/choreward/assets/54967388/ffe97bbc-414b-4fa9-b85e-d8b08b269be1)
+
+My Families (Family Head)  
+![image](https://github.com/WBot3000/choreward/assets/54967388/d7488b83-ed81-4845-8e26-34cba4a24842)
+
