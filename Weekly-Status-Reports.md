@@ -1,10 +1,10 @@
 # Weekly Status Reports  
 ## Sprint 1  
 ### 10/11/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+- Walker Bove: Added mockups to Github
+- Rongda Kang: Created AWS AIM accounts for everybody
+- Ruchita Paithankar: Fixed labeling error on Component View and set up the Vite project.
+- Hantao Guo: Started work on test functions
 
 ### 10/18/2023  
 - Walker Bove:  
