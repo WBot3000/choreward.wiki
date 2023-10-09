@@ -3,13 +3,20 @@ As Choreward functions as both a competitive game and a social media app, featur
 
 ## Features
 - Users should be able to create family groups comprising of multiple users
-  - The creator can also manage videos members of the family have posted
+  - They invite these users by sending invite requests to their accounts
+  - The creator of a family can also manage videos members of the family have posted
 - Users should be able to upload videos to the application, and write small descriptions for them
+  - User selects which family they would like to upload the video for
   - Other users should then be able to comment on these videos, and "like" them
 - Users should be able to report inappropriate content published on the platform
+  - They can report users for inappropriate names or inappropriate 
 - The system will turn likes earned into points for the user who posted it at a set conversion rate
 - The creators of family groups should be able to create custom rewards for other members of the family to exchange for points
-- The creators of family groups should be able to challenge other families in 1 on 1 chore competitions, where members of both families post as many videos of them doing chores as they can, with the winner being determined by whichever family's videos get the most likes.
+  - When a user redeems an award, a notification is sent to the family head's messages.
+- The creators of family groups should be able to challenge other families in 1 on 1 chore competitions, where members of both families post as many videos of them doing chores as they can
+  - Competitions can last from one week to one month
+  - Challenger selects which chores they want for the competition
+  - The winner is determined by whichever family's videos get the most likes.
 
 ## Mockups
 Weekly Tasks Page  
@@ -38,3 +45,6 @@ Family Upload Image/Video Viewer Modal
 
 User Options Modal  
 ![image](https://github.com/WBot3000/choreward/assets/54967388/a636006d-1ba6-4b19-ac9a-113b16c44634)
+
+Notifications Modal
+![image](https://github.com/WBot3000/choreward/assets/54967388/29d55d09-cb19-4177-abd3-4e5807b99327)
