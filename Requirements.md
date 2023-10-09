@@ -46,5 +46,5 @@ Family Upload Image/Video Viewer Modal
 User Options Modal  
 ![image](https://github.com/WBot3000/choreward/assets/54967388/a636006d-1ba6-4b19-ac9a-113b16c44634)
 
-Notifications Modal
+Notifications Modal  
 ![image](https://github.com/WBot3000/choreward/assets/54967388/29d55d09-cb19-4177-abd3-4e5807b99327)
