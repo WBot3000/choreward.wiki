@@ -11,6 +11,7 @@ As Choreward functions as both a competitive game and a social media app, featur
 - Users should be able to report inappropriate content published on the platform
   - They can report users for inappropriate names or inappropriate 
 - The system will turn likes earned into points for the user who posted it at a set conversion rate
+  - Not sure of the conversion rate yet, but might just be 1 to 1 for simplicity's sake
 - The creators of family groups should be able to create custom rewards for other members of the family to exchange for points
   - When a user redeems an award, a notification is sent to the family head's messages.
 - The creators of family groups should be able to challenge other families in 1 on 1 chore competitions, where members of both families post as many videos of them doing chores as they can
