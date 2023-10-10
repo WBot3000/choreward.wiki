@@ -48,9 +48,9 @@ The team will continue working on the already noted issues in the Github. No new
 
   **Next week:** TODO
 
-* **Ruchita**: TODO
+* **Ruchita**: Updated the Container View and the architecture. Setup ViteJS. Created AWS account and learned about lambda functions with Rongda's help
 
-  **Next week:**  TODO
+  **Next week:**  Completing a few frontend pages from the mockups.
 
 * **Hantao**: TODO
 
