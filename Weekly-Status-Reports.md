@@ -1,61 +1,70 @@
-# Weekly Status Reports  
-## Sprint 1  
-### 10/11/2023  
-- Walker Bove: Added mockups to Github
-- Rongda Kang: Created AWS AIM accounts for everybody
-- Ruchita Paithankar: Fixed labeling error on Component View and set up the Vite project.
-- Hantao Guo: Started work on test functions
+# Choreward Status Update
+## MID of Sprint 1
+## Date:  2023-10-04 - 2023-10-11
+## Major Project Feature Summary:
 
-### 10/18/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
 
 
-## Sprint 2  
-### 10/25/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+**Major Project Feature % completed to date**
 
-### 11/1/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+| Feature | Status | Completion Percentage |
+|:--|:--|:-- |
+| Set up AWS AIM Accounts | ✅ | 100% |
+| User Authentication and Basic Login Layout | ⛔️ | 0% |
+| Create front end structure (three main pages and navigating between them) | 🔶 | TODO% |
+| Create schema for the DynamoDB objects | 🔶 | TODO% |
+| Write out initial test cases | 🔶 | TODO% |
 
 
-## Sprint 3  
-### 11/8/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+## Current Project Status Summary:   AMBER
 
-### 11/15/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+Work has been somewhat slow this week due to the busy schedules and other external circumstances of the team members. However, once the AWS Amplify Development portal is hooked up to the Github repository, development should occur much more rapidly.
 
 
-## Sprint 4  
-### 10/22/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+## Team Status Summary:
+The team will continue working on the already noted issues in the Github. No new issues have come up so far.
 
-### 11/29/2023 (Thanksgiving Break)    
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
 
-### 12/6/2023  
-- Walker Bove:  
-- Rongda Kang:  
-- Ruchita Paithankar:  
-- Hantao Guo:  
+## Team Goals for the upcoming week: 
+- Connect ViteJS frontend to AWS Amplify
+- Finish basic structure of frontend (at least three page breakup)
+- Work on (and hopefully finish) basic authentication with login page
+- Finish Version 1 design for DynamoDB design
+- Rework tests to work with AWS Lambda functions.
+
+
+## Individual Team Member Status:
+
+* **Walker**: Added mockups to Github
+    
+  **Next week:** Assist in front-end and back-end development where needed
+
+* **Rongda**: TODO 
+
+  **Next week:** TODO
+
+* **Ruchita**: TODO
+
+  **Next week:**  TODO
+
+* **Hantao**: TODO
+
+  **Next week:** TODO
+
+
+## Past week team activities:
+
+Description of activities in the past week and who was involved
+* Working group meeting (Walker, Rongda, Ruchita) 10/09/2023
+
+
+## Team Project Decisions:
+* No changes since last week
+
+## Other Comments:
+No other comments
