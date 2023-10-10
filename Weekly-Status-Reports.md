@@ -40,7 +40,7 @@ The team will continue working on the already noted issues in the Github. No new
 
 ## Individual Team Member Status:
 
-* **Walker**: Added mockups to Github
+* **Walker**: Added mockups to Github. Ran team meeting and created AWS account, studied AWS further
     
   **Next week:** Assist in front-end and back-end development where needed
 
