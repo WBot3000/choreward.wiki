@@ -61,6 +61,7 @@ The team will continue working on the already noted issues in the Github. No new
 
 Description of activities in the past week and who was involved
 * Working group meeting (Walker, Rongda, Ruchita) 10/09/2023
+* Connecting Github to Amplify (Walker, Rongda) 10/11/2023
 
 
 ## Team Project Decisions:
