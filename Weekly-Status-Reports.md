@@ -14,7 +14,7 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Set up AWS AIM Accounts | ✅ | 100% |
+| Set up AWS IAM Accounts | ✅ | 100% |
 | User Authentication and Basic Login Layout | ⛔️ | 0% |
 | Create front end structure (three main pages and navigating between them) | 🔶 | TODO% |
 | Create schema for the DynamoDB objects | 🔶 | TODO% |
