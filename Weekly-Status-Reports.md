@@ -16,9 +16,9 @@
 |:--|:--|:-- |
 | Set up AWS IAM Accounts | ✅ | 100% |
 | User Authentication and Basic Login Layout | ⛔️ | 0% |
-| Create front end structure (three main pages and navigating between them) | 🔶 | TODO% |
-| Create schema for the DynamoDB objects | 🔶 | TODO% |
-| Write out initial test cases | 🔶 | TODO% |
+| Create front end structure (three main pages and navigating between them) | 🔶 | 20% |
+| Create schema for the DynamoDB objects | 🔶 | 20% |
+| Write out initial test cases | 🔶 | 20% |
 
 
 ## Current Project Status Summary:   AMBER
@@ -44,17 +44,17 @@ The team will continue working on the already noted issues in the Github. No new
     
   **Next week:** Assist in front-end and back-end development where needed
 
-* **Rongda**: TODO 
+* **Rongda**: Set up AWS IAM accounts, further taught about AWS
 
-  **Next week:** TODO
+  **Next week:** Work on the initial database schema.
 
 * **Ruchita**: Updated the Container View and the architecture. Setup ViteJS. Created AWS account and learned about lambda functions with Rongda's help
 
   **Next week:**  Completing a few frontend pages from the mockups.
 
-* **Hantao**: TODO
+* **Hantao**: Started planning out test cases
 
-  **Next week:** TODO
+  **Next week:** Make test cases compatible with Lambda functions.
 
 
 ## Past week team activities:
