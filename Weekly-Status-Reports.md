@@ -1,7 +1,7 @@
 # Choreward Status Update
 ## MID of Sprint 1  
-## Date:  2023-10-04 - 2023-10-11  
-## Major Project Feature Summary:  
+### Date:  2023-10-04 - 2023-10-11  
+### Major Project Feature Summary:  
 
 | Status | Symbol | 
 |:--|:--|
@@ -21,16 +21,16 @@
 | Write out initial test cases | 🔶 | 20% |
 
 
-## Current Project Status Summary:   AMBER
+### Current Project Status Summary:   AMBER
 
 Work has been somewhat slow this week due to the busy schedules and other external circumstances of the team members. However, once the AWS Amplify Development portal is hooked up to the Github repository, development should occur much more rapidly.
 
 
-## Team Status Summary:
+### Team Status Summary:
 The team will continue working on the already noted issues in the Github. No new issues have come up so far.
 
 
-## Team Goals for the upcoming week: 
+### Team Goals for the upcoming week: 
 - Connect ViteJS frontend to AWS Amplify
 - Finish basic structure of frontend (at least three page breakup)
 - Work on (and hopefully finish) basic authentication with login page
@@ -38,7 +38,7 @@ The team will continue working on the already noted issues in the Github. No new
 - Rework tests to work with AWS Lambda functions.
 
 
-## Individual Team Member Status:
+### Individual Team Member Status:
 
 * **Walker**: Added mockups to Github. Ran team meeting and created AWS account, studied AWS further
     
@@ -57,17 +57,15 @@ The team will continue working on the already noted issues in the Github. No new
   **Next week:** Make test cases compatible with Lambda functions.
 
 
-## Past week team activities:
-
-Description of activities in the past week and who was involved
+### Past week team activities:
 * Working group meeting (Walker, Rongda, Ruchita) 10/09/2023
 * Connecting Github to Amplify (Walker, Rongda) 10/11/2023
 
 
-## Team Project Decisions:
+### Team Project Decisions:
 * No changes since last week
 
-## Other Comments:
+### Other Comments:
 No other comments
 
 
@@ -75,8 +73,8 @@ No other comments
 
 
 ## END of Sprint 1
-## Date:  2023-10-12 - 2023-10-18
-## Major Project Feature Summary:
+### Date:  2023-10-12 - 2023-10-18
+### Major Project Feature Summary:
 
 | Status | Symbol | 
 |:--|:--|
@@ -104,23 +102,23 @@ No other comments
 | Accept or decline Family Fight challenge | ⛔️ | 0% |
 
 
-## Current Project Status Summary:   GREEN
+### Current Project Status Summary:   GREEN
 
 Work has been better due to the setup of AWS Amplify. The first version of the database schema has been created, and the frontend has had a good amount of work done on it. Hopefully we'll get a good amount of frontend components created within the next week.
 
 
-## Team Status Summary:
+### Team Status Summary:
 Same as last week.
 
 
-## Team Goals for the upcoming week: 
+### Team Goals for the upcoming week: 
 - Finish basic structure of frontend (at least three page breakup)
 - Create displays for video portal and selected videos
 - Work on family management tools
 - Work on (and hopefully finish) basic authentication with login page
 
 
-## Individual Team Member Status:
+### Individual Team Member Status:
 
 * **Walker**: Mainly administrative tasks. Created the rest of the Github issues. Also worked with Rongda to create the first version of the DynamoDB schema.
     
@@ -139,14 +137,14 @@ Same as last week.
   **Next week:** Continue working on test functionality.
 
 
-## Past week team activities:
+### Past week team activities:
 
 Description of activities in the past week and who was involved
 * Install Amplify terminal for Ruchita (Ruchita, Rongda) 10/14/2023
 * Database Design Meeting (Walker, Rongda) 10/17/2023
 
-## Team Project Decisions:
+### Team Project Decisions:
 * Users will only be able to be apart of one family for now to keep things simple.
 
-## Other Comments:
+### Other Comments:
 No other comments
