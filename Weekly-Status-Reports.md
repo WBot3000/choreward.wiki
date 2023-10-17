@@ -89,34 +89,41 @@ No other comments
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| User Authentication and Login/Signup Pages | 🔶 | 25% |
-| Weekly Tasks Page | 🔶 | 20% |
-| Family Fights Page Layout| 🔶 | 20% |
-| My Families Page Layout| 🔶 | 20% |
-| Send family invites to other users| 🔶 | 20% |
-| Notifications Page Layout| 🔶 | 20% |
+| User Authentication and Login/Signup Pages | 🔶 | TODO% |
+| Weekly Tasks Page | 🔶 | TODO% |
+| View videos | 🔶 | TODO% |
+| Comment and like videos | 🔶 | TODO% |
+| Convert likes to points after the week is over | 🔶 | TODO% |
+| Upload videos | 🔶 | TODO% |
+| Family Fights Page Layout | 🔶 | TODO% |
+| Challenge family to Family Fight | 🔶 | TODO% |
+| My Families Page Layout | 🔶 | TODO% |
+| Manage family rewards | 🔶 | TODO% |
+| Send family invites to other users | 🔶 | TODO% |
+| Notifications Page Layout | 🔶 | TODO% |
+| Accept or decline Family Fight challenge | 🔶 | TODO% |
 
 
 ## Current Project Status Summary:   AMBER
 
+TODO
 Work has been somewhat slow this week due to the busy schedules and other external circumstances of the team members. However, once the AWS Amplify Development portal is hooked up to the Github repository, development should occur much more rapidly.
 
 
 ## Team Status Summary:
-The team will continue working on the already noted issues in the Github. No new issues have come up so far.
+Same as last week.
 
 
 ## Team Goals for the upcoming week: 
-- Connect ViteJS frontend to AWS Amplify
 - Finish basic structure of frontend (at least three page breakup)
+- Create displays for video portal and selected videos
+- Work on family management tools
 - Work on (and hopefully finish) basic authentication with login page
-- Finish Version 1 design for DynamoDB design
-- Rework tests to work with AWS Lambda functions.
 
 
 ## Individual Team Member Status:
 
-* **Walker**: Mainly administrative tasks. Created the rest of the Github issues.
+* **Walker**: Mainly administrative tasks. Created the rest of the Github issues. Also assisted with the DynamoDB schema.
     
   **Next week:** Assist in front-end and back-end development where needed
 
