@@ -144,10 +144,10 @@ Same as last week.
 
 Description of activities in the past week and who was involved
 * Install Amplify terminal for Ruchita (Ruchita, Rongda) 10/14/2023
-(Unfortunately, the group was unable to find a good meeting time for this week)
+* Database Design Meeting (Walker, Rongda) 10/17/2023
 
 ## Team Project Decisions:
-* No changes since last week
+* Users will only be able to be apart of one family for now to keep things simple.
 
 ## Other Comments:
 No other comments
