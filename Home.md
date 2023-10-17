@@ -23,7 +23,7 @@ Each family consists of a head (the person who makes the family group), and vari
 ## Communications Plan
 
 ### Working team meetings
-Working meetings (for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.) will be on Sundays from 3:00 PM to 4:00 PM
+Working meetings (for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.) aren't able to be scheduled for a specific date, due to the constantly changing schedules of the team members. However, tentative work meetings are on Mondays at any time between 6:30 PM and 9:00 PM.
 
 ### Issues meetings
 If a team member has a problem with the project at any moment (either they are confused about what they should be doing, or they need help doing it), they can email the project lead (Walker Bove) for any advice, which he will respond to within 24-48 hours. If a team member has a problem with the group, they can contact the project manager (Richard Kempinski).
