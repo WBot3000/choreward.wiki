@@ -88,14 +88,14 @@ No other comments
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | User Authentication and Login/Signup Pages | 🔶 | 20% |
-| Weekly Tasks Page Layout | 🔶 | 50% |
+| Weekly Tasks Page Layout | 🔶 | 80% |
 | View videos | ⛔️ | 0% |
 | Comment and like videos | ⛔️ | 0% |
 | Give points to users after the week is over (for Weekly Tasks), or the fight is finished (for Family Fights) | ⛔️ | 0% |
-| Upload videos | 🔶 | TODO% |
-| Family Fights Page Layout | 🔶 | 50% |
+| Upload videos | ⛔️ | 0% |
+| Family Fights Page Layout | 🔶 | 80% |
 | Challenge family to Family Fight | ⛔️ | 0% |
-| My Families Page Layout | 🔶 | 50% |
+| My Families Page Layout | 🔶 | 80% |
 | Manage family rewards | ⛔️ | 0% |
 | Send family invites to other users | ⛔️ | 0% |
 | Send relevant notifications to users | ⛔️ | 0% |
