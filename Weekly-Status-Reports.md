@@ -126,11 +126,11 @@ Same as last week.
 
 * **Rongda**: Helped team members use AWS Amplify CLI, and worked with Walker to create the first version of the DynamoDB schema.
 
-  **Next week:** Help create more frontend components.
+  **Next week:** Connect front-end and back-end using Lambda functions.
 
 * **Ruchita**: Continued on developing the front end layout. Got Amplify CLI set up.
 
-  **Next week:**  Help create more frontend components.
+  **Next week:**  Help create more front-end components.
 
 * **Hantao**: Studied AWS Lambda functions to get tests set up.
 
