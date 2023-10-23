@@ -19,6 +19,9 @@ As Choreward functions as both a competitive game and a social media app, featur
   - Challenger selects which chores they want for the competition
   - The winner is determined by whichever family's videos get the most likes.
 
+## Database Schema
+![image](https://github.com/WBot3000/choreward/assets/54967388/a31cced5-1dc2-4916-83fd-1e65d57d052c)
+
 ## Mockups
 Weekly Tasks Page  
 ![image](https://github.com/WBot3000/choreward/assets/54967388/08b0baae-f43d-4d65-bb06-232ad95f9ea6)
