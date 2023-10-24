@@ -1,6 +1,6 @@
-## END of Sprint 1
-### Date:  2023-10-12 - 2023-10-18
-### Major Project Feature Summary:
+# END of Sprint 1
+## Date:  2023-10-12 - 2023-10-18
+## Major Project Feature Summary:
 
 | Status | Symbol | 
 |:--|:--|
@@ -28,12 +28,12 @@
 | Accept or decline Family Fight challenge | ⛔️ | 0% |
 
 
-### Current Project Status Summary:   GREEN
+## Current Project Status Summary:   GREEN
 
 Work has been better due to the setup of AWS Amplify. The first version of the database schema has been created, and the frontend has had a good amount of work done on it. Hopefully we'll get a good amount of frontend components created within the next week.
 
 
-### Team Status Summary:
+## Team Status Summary:
 Same as last week.
 
 
@@ -44,7 +44,7 @@ Same as last week.
 - Work on (and hopefully finish) basic authentication with login page
 
 
-### Individual Team Member Status:
+## Individual Team Member Status:
 
 * **Walker**: Mainly administrative tasks. Created the rest of the Github issues. Also worked with Rongda to create the first version of the DynamoDB schema.
     
@@ -63,14 +63,14 @@ Same as last week.
   **Next week:** Continue working on test functionality.
 
 
-### Past week team activities:
+## Past week team activities:
 
 Description of activities in the past week and who was involved
 * Install Amplify terminal for Ruchita (Ruchita, Rongda) 10/14/2023
 * Database Design Meeting (Walker, Rongda) 10/17/2023
 
-### Team Project Decisions:
+## Team Project Decisions:
 * Users will only be able to be apart of one family for now to keep things simple.
 
-### Other Comments:
+## Other Comments:
 No other comments
