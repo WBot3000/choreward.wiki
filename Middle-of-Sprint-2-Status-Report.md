@@ -13,7 +13,7 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| User Authentication and Login/Signup Pages | 🔶 | 20% |
+| User Authentication and Login/Signup Pages | 🔶 | 50% |
 | Weekly Tasks Page Layout | ✅ | 100% |
 | View videos | ⛔️ | 0% |
 | Comment and like videos | ⛔️ | 0% |
@@ -28,9 +28,9 @@
 | Accept or decline Family Fight challenge | ⛔️ | 0% |
 
 
-## Current Project Status Summary:   GREEN
+## Current Project Status Summary:   AMBER
 
-Work has been better due to the setup of AWS Amplify. The first version of the database schema has been created, and the frontend has had a good amount of work done on it. Hopefully we'll get a good amount of frontend components created within the next week.
+Progress has once again been a bit slow. Same reasons as ever. Hopefully we'll get more time to work on the project in the upcoming week. Once again, I'm not too worried, since there seems to be bursts of progress every so often. But still watching the schedule, just in case something goes wrong.
 
 
 ## Team Status Summary:
@@ -38,9 +38,9 @@ Same as last week.
 
 
 ### Team Goals for the upcoming week: 
-- Create displays for video portal and selected videos
+- Keep working on displays for video portal and selected videos
 - Work on family management tools
-- Work on (and hopefully finish) basic authentication with login page
+- Finish up basic authentication with login page
 
 
 ## Individual Team Member Status:
@@ -49,13 +49,13 @@ Same as last week.
     
   **Next week:** Finish these modals.
 
-* **Rongda**: TODO
+* **Rongda**: Setting up authentication. Going to create a login and signup page using a template.
 
-  **Next week:** TODO
+  **Next week:** Finish up the login page
 
-* **Ruchita**: Improved the design of the three main pages. Started work on the login page.
+* **Ruchita**: Improved the design of the three main pages. Will help with Rongda on the login/signup pages.
 
-  **Next week:**  Finish up the login page.
+  **Next week:**  Continue working on various frontend components.
 
 * **Hantao**: TODO
 
