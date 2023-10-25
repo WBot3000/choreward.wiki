@@ -57,7 +57,7 @@ Same as last week.
 
   **Next week:**  Continue working on various frontend components.
 
-* **Hantao**: TODO
+* **Hantao**: Studied AWS Lambda functions to get tests set up.
 
   **Next week:** TODO
 
