@@ -15,7 +15,7 @@
 |:--|:--|:-- |
 | User Authentication and Login/Signup Pages | 🔶 | 50% |
 | Weekly Tasks Page Layout | ✅ | 100% |
-| View videos | ⛔️ | 0% |
+| View videos | 🔶 | 5% |
 | Comment and like videos | ⛔️ | 0% |
 | Give points to users after the week is over (for Weekly Tasks), or the fight is finished (for Family Fights) | ⛔️ | 0% |
 | Upload videos | ⛔️ | 0% |
