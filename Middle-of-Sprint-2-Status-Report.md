@@ -34,7 +34,7 @@ Progress has once again been a bit slow. Same reasons as ever. Hopefully we'll g
 
 
 ## Team Status Summary:
-Same as last week.
+Same as last week. Not much changes regarding the overall workflow to be honest.
 
 
 ### Team Goals for the upcoming week: 
