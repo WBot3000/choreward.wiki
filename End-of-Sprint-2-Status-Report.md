@@ -52,9 +52,9 @@ The majority of the front end components are at least templated right now. The b
 
   **Next week:** Start connecting the backend to the frontend using AWS Lambda functions  (backend part of the backend-frontend integration process).
 
-* **Ruchita**: Polished the main pages, worked with Rongda to integrate all the frontend pages into the main application.
+* **Ruchita**: Polished the main pages, working with Rongda to integrate all the frontend pages into the main application.
 
-  **Next week:**  Help with any extra frontend work, and handle the frontend part of the backend-frontend integration process.
+  **Next week:**  Finish currently needed integration, help with any extra frontend work, and handle the frontend part of the backend-frontend integration process.
 
 * **Hantao**: Created tests for frontend components to make sure all the components are being created correctly
 
