@@ -20,7 +20,7 @@
 | Give points to users after the week is over (for Weekly Tasks), or the fight is finished (for Family Fights) | ⛔️ | 0% |
 | Upload videos | 🔶 | 10% |
 | Family Fights Page Layout | ✅ | 100% |
-| Challenge family to Family Fight | 🔶 | 5% |
+| Challenge family to Family Fight | 🔶 | 25% |
 | My Families Page Layout | ✅ | 100% |
 | Manage family rewards | 🔶 | 25% |
 | Send family invites to other users | 🔶 | 15% |
