@@ -44,17 +44,17 @@ There was more frontend work that needed to be done than initially expected. Mos
 
 ## Individual Team Member Status:
 
-* **Walker**: Continued administrative tasks. Prepared all modals for backend connections.
+* **Walker**: Continued administrative tasks. Prepared all modals for backend connections. Helped with front end page integration.
     
-  **Next week:** Still need to integrate modals into the main branch.
+  **Next week:** Still need to integrate modals into the main branch. Help out with any extra work that's needed.
 
-* **Rongda**: Continued AWS Lambda work.
+* **Rongda**: Continued AWS Lambda work. Assisted with AWS integration questions.
 
   **Next week:** Continue writing AWS Lambda functions to send and receive data to and from the frontend.
 
-* **Ruchita**: Integrated front end pages into the main branch. Created My Family page for users not part of a family, where they can either create their own family or accept invites to an existing family.
+* **Ruchita**: Integrated front end pages into the main branch. Currently creating My Family page for users not part of a family, where they can either create their own family or accept invites to an existing family.
 
-  **Next week:**  Continue helping with any extra frontend work and the frontend part of the backend-frontend integration process.
+  **Next week:**  Finish non-family My Family page. Continue helping with any extra frontend work and the frontend part of the backend-frontend integration process.
 
 * **Hantao**: Continued defining tests for frontend components (did them for main pages).
 
@@ -64,7 +64,7 @@ There was more frontend work that needed to be done than initially expected. Mos
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
-No group activities this week
+No set group meetings this week, though we have been collaborating on Discord.
 
 ## Team Project Decisions:
 * Weekly Tasks will be hard-coded for now, as that will make it so that we store less data in DynamoDB and relieve some development pressures.
