@@ -44,9 +44,9 @@ There was more frontend work that needed to be done than initially expected. Mos
 
 ## Individual Team Member Status:
 
-* **Walker**: Continued administrative tasks. Prepared all modals for backend connections. Helped with front end page integration.
+* **Walker**: Continued administrative tasks. Prepared all modals for backend connections. Helped with front end page integration, including starting modal integration.
     
-  **Next week:** Still need to integrate modals into the main branch. Help out with any extra work that's needed.
+  **Next week:** Continue integrating modals into the main branch. Help out with any extra work that's needed.
 
 * **Rongda**: Continued AWS Lambda work. Assisted with AWS integration questions.
 
