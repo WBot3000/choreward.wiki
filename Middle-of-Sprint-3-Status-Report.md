@@ -65,7 +65,8 @@ There was more frontend work that needed to be done than initially expected. Mos
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
-No set group meetings this week, though we have been collaborating on Discord.
+11/8/2023 - Authentication Setup (Walker and Rongda)
+We have also been collaborating on Discord.
 
 ## Team Project Decisions:
 * Weekly Tasks will be hard-coded for now, as that will make it so that we store less data in DynamoDB and relieve some development pressures.
