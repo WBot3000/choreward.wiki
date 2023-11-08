@@ -44,21 +44,21 @@ There was more frontend work that needed to be done than initially expected. Mos
 
 ## Individual Team Member Status:
 
-* **Walker**: Continuing administrative tasks. Prepared all modals for backend connections.
+* **Walker**: Continued administrative tasks. Prepared all modals for backend connections.
     
   **Next week:** Still need to integrate modals into the main branch.
 
-* **Rongda**: TODO
+* **Rongda**: Continued AWS Lambda work.
 
-  **Next week:** TODO
+  **Next week:** Continue writing AWS Lambda functions to send and receive data to and from the frontend.
 
 * **Ruchita**: Integrated front end pages into the main branch. Created My Family page for users not part of a family, where they can either create their own family or accept invites to an existing family.
 
   **Next week:**  Continue helping with any extra frontend work and the frontend part of the backend-frontend integration process.
 
-* **Hantao**: TODO
+* **Hantao**: Continued defining tests for frontend components (did them for main pages).
 
-  **Next week:** TODO
+  **Next week:** Continue testing, and start up tests for backend.
 
 
 ## Past week team activities:
