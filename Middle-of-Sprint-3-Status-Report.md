@@ -22,6 +22,7 @@
 | Family Fights Page Layout | ✅ | 100% |
 | Challenge family to Family Fight | 🔶 | 25% |
 | My Families Page Layout | ✅ | 100% |
+| My Families Page Layout (without Family) | 🔶 | 10% |
 | Manage family rewards | 🔶 | 25% |
 | Send family invites to other users | 🔶 | 25% |
 | Send relevant notifications to users | 🔶 | 10% |
