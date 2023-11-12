@@ -35,7 +35,7 @@ Same as always. The color probably has more to do with my own nerves than the te
 
 
 ## Team Status Summary:
-There was more frontend work that needed to be done than initially expected. Most of it involves preparing the frontend components for receiving backend data, although there were a few components that we just didn't design yet. (TODO: Add details about the backend stuff here)
+There was more frontend work that needed to be done than initially expected. Most of it involves preparing the frontend components for receiving backend data, although there were a few components that we just didn't design yet. The brunt of the backend of work will be done next week.
 
 
 ### Team Goals for the upcoming week: 
