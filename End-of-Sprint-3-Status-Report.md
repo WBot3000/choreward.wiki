@@ -56,7 +56,7 @@ There was more frontend work that needed to be done than initially expected. Mos
 
   **Next week:** TODO
 
-* **Ruchita**: TODO
+* **Ruchita**: Developed My Family page for users who aren't a part of any families.
 
   **Next week:**  TODO
 
