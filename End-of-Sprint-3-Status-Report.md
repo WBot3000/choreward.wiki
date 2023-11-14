@@ -30,12 +30,14 @@
 
 
 ## Current Project Status Summary:   AMBER
-
+We're a bit further behind then I would like to be honest. I'm probably gonna work on this over the break to help speed up progress.
 **TODO: UPDATE THIS**  
+
 Same as always. The color probably has more to do with my own nerves than the team's ability to be honest, although all of our busy schedules makes it difficult to determine what we'll able to get done each week. If we have to trim any features, we'll probably have a good idea of what those are by next week.
 
 
 ## Team Status Summary:
+**TODO: UPDATE THIS**  
 There was more frontend work that needed to be done than initially expected. Most of it involves preparing the frontend components for receiving backend data, although there were a few components that we just didn't design yet. The brunt of the backend of work will be done next week.
 
 
