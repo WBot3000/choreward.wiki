@@ -30,7 +30,7 @@
 
 
 ## Current Project Status Summary:   AMBER
-We're a bit further behind then I would like to be honest. I'm probably gonna work on this over the break to help speed up progress. (Note: I'm writing this right before I plan a big frontend-backend integration task. If I'm able to get all of that done within the night, I'll probably feel much better about where we're at).
+We're a bit further behind then I would like to be honest. I'm probably gonna work on this over the break to help speed up progress. Rongda has assured me that it's more like a lot of small tasks that all get done at once. I'm just hoping that the "wave" of tasks comes soon. (Note: I'm writing this right before I plan a big frontend-backend integration task. If I'm able to get all of that done within the night, I'll probably feel much better about where we're at).
 
 
 ## Team Status Summary:
