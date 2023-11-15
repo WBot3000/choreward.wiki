@@ -64,7 +64,7 @@ There has been a slow but steady stream of work throughout the week, followed by
 ## Past week team activities:
 
 Description of activities in the past week and who was involved  
-11/14/2023 - Frontend-Backend Big Integration Meeting (Walker and Rongda)  
+11/14/2023 - Frontend-Backend Big Integration Meeting (Walker, Rongda, and Ruchita)  
 We have continued collaborating on Discord.  
 
 ## Team Project Decisions:
