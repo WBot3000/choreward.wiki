@@ -30,15 +30,11 @@
 
 
 ## Current Project Status Summary:   AMBER
-We're a bit further behind then I would like to be honest. I'm probably gonna work on this over the break to help speed up progress.
-**TODO: UPDATE THIS**  
-
-Same as always. The color probably has more to do with my own nerves than the team's ability to be honest, although all of our busy schedules makes it difficult to determine what we'll able to get done each week. If we have to trim any features, we'll probably have a good idea of what those are by next week.
+We're a bit further behind then I would like to be honest. I'm probably gonna work on this over the break to help speed up progress. (Note: I'm writing this right before I plan a big frontend-backend integration task. If I'm able to get all of that done within the night, I'll probably feel much better about where we're at).
 
 
 ## Team Status Summary:
-**TODO: UPDATE THIS**  
-There was more frontend work that needed to be done than initially expected. Most of it involves preparing the frontend components for receiving backend data, although there were a few components that we just didn't design yet. The brunt of the backend of work will be done next week.
+There has been a slow but steady stream of work throughout the week, followed by a big bunch of work due to us finally being able to connect frontend and backend. Hopefully all of the major stuff will get done within the next few days. Will probably have to pull a couple of longer nights.
 
 
 ### Team Goals for the upcoming week: 
@@ -50,28 +46,29 @@ There was more frontend work that needed to be done than initially expected. Mos
 
 * **Walker**: Continued administrative tasks and modal integration. Worked on the data handling on the front end.
     
-  **Next week:** TODO
+  **Next week:** Finish any frontend-backend integration tasks. Start with polish and any auxiliary tasks that'll be needed.
 
-* **Rongda**: TODO
+* **Rongda**: Setup Lambda functions for backend. Assisted with the frontend-backend integration by showing off how they worked.
 
-  **Next week:** TODO
+  **Next week:** Finish any frontend-backend integration tasks. Set up notification system.
 
 * **Ruchita**: Developed My Family page for users who aren't a part of any families.
 
-  **Next week:**  TODO
+  **Next week:**  Frontend polishing. Fix any errors on the
 
 * **Hantao**: Setting up CI Workflow with Github actions
 
-  **Next week:** TODO
+  **Next week:** Finish up any Workflow tasks that need to get done. Plan usability testing.
 
 
 ## Past week team activities:
 
 Description of activities in the past week and who was involved  
+11/14/2023 - Frontend-Backend Big Integration Meeting (Walker and Rongda)  
 We have continued collaborating on Discord.  
 
 ## Team Project Decisions:
 * Weekly Tasks will be remain hard-coded. We probably won't have enough time within the semester to get a dynamic system going on top of all the other things we have to do.
 
 ## Other Comments:
-No other comments
+Preparing for lots of crunch. Hopefully everything will operate smoothly.
