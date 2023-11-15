@@ -69,6 +69,7 @@ We have continued collaborating on Discord.
 
 ## Team Project Decisions:
 * Weekly Tasks will be remain hard-coded. We probably won't have enough time within the semester to get a dynamic system going on top of all the other things we have to do.
+* Right now, we're going to assume all invitations will be accepted, and just update database stuff accordingly, so we don't have to manage invite data.
 
 ## Other Comments:
 Preparing for lots of crunch. Hopefully everything will operate smoothly.
