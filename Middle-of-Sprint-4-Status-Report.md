@@ -60,7 +60,8 @@ Everyone has pretty much been working on integration at this point. The outline 
 
 ## Past week team activities:
 
-Description of activities in the past week and who was involved  
+Description of activities in the past week and who was involved 
+11/29/2023 - Big Integration Meeting (Walker, Rongda, Ruchita) 
 We have continued collaborating on Discord.  
 
 ## Team Project Decisions:
