@@ -54,9 +54,9 @@ Same as last week. As stated before, a big wave of work just occured, which alwa
 
   **Next week:**  Frontend polishing.
 
-* **Hantao**: TODO
+* **Hantao**: Testing
 
-  **Next week:** TODO
+  **Next week:** More testing
 
 
 ## Past week team activities:
