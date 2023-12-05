@@ -13,8 +13,7 @@ Each family consists of a head (the person who makes the family group), and vari
 - Project Lead: Walker Bove
 - Project Manager: Richard Kempinski
 - Architect: Rongda Kang
-- Frontend Developers: Rongda Kang
-- Full-Stack Developers: Hantao Guo, Ruchita Paithankar
+- Full-Stack Developers: Rongda Kang, Ruchita Paithankar
 - AWS Manager: Rongda Kang
 - DevOps lead: Ruchita Paithankar
 - Test Lead: Hantao Guo
@@ -40,7 +39,7 @@ As Agile is being used, we will be able to go back and forth between different d
 * Week 6-10: Implementation
 * Week 11-13: Validation and Verification
 ## Project Management:
-- We use Jira to Manage our Project, Our Project Site is at (https://choreward.atlassian.net/)
+- We use Github's project management tools to manage our project (Issues, Projects, and this very Wiki)
 - Moreover, we use Discord as our daily communication channel
 - For the Production dev environment we use AWS as our service management tool.
 ## Risks
