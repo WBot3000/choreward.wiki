@@ -1,4 +1,4 @@
-# MID of Sprint 4
+# END of Sprint 4
 ## Date:  2023-11-29 - 2023-12-06
 ## Major Project Feature Summary:
 
