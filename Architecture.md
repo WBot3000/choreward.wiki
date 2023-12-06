@@ -31,6 +31,11 @@ are the backbone of the infrastructure, providing a variety of solutions for hos
 ### Container View
 ![ContainerViewUdated](https://github.com/WBot3000/choreward/assets/92649107/e838c043-a837-4bc6-8c74-f2aee09e83f0)
 
+
+## GraphQL Schema  
+[schema.json](https://github.com/WBot3000/choreward/files/13592542/schema.json)
+
+
 ## Non-functional Requirements
 - **Availability:** The application contains a real-time component in the form of weekly tasks and family competitions, so the ability to access the site within a certain time period is a must. In order to achieve this, every time the data is changed, it will be re-fetched, so the user is always working with the latest available data.
 - **Usability:** The application will be used by younger children, so ease of use is a must. Every time a person creates a new UI component is created, another member of the team will review it to determine how intuitive it is.
