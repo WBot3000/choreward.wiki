@@ -29,8 +29,7 @@ are the backbone of the infrastructure, providing a variety of solutions for hos
 ![Choreward Context View](https://github.com/WBot3000/choreward/assets/54967388/1f97a46c-987e-48b2-923b-a5ac97eaaf6c)
 
 ### Container View
-![Choreward Container View](https://github.com/WBot3000/choreward/assets/92649107/5311fd22-3f0e-4606-8701-140c645039d1)
-
+![ContainerViewUdated](https://github.com/WBot3000/choreward/assets/92649107/e838c043-a837-4bc6-8c74-f2aee09e83f0)
 
 ## Non-functional Requirements
 - **Availability:** The application contains a real-time component in the form of weekly tasks and family competitions, so the ability to access the site within a certain time period is a must. In order to achieve this, every time the data is changed, it will be re-fetched, so the user is always working with the latest available data.
