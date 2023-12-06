@@ -64,7 +64,7 @@ Same as last week. As stated before, a big wave of work just occured, which alwa
 Description of activities in the past week and who was involved 
 12/3/2023 - Integration Meeting (Walker, Rongda) 
 12/5/2023 - Big Bugfixing and Integration Meeting (Walker, Rongda, Ruchita)
-12/6/2023 - Finish Integration Meeting and Presentation Preparation
+12/6/2023 - Finish Integration Meeting and Presentation Preparation (Walker, Rongda, Ruchita)
 We have continued collaborating on Discord.  
 
 ## Team Project Decisions:
